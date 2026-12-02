@@ -13,6 +13,12 @@
 - date: 2026-12-03
   speaker: Paula Cordero Encinar
   affiliation: Imperial College London
+  title: Diffusion annealed Langevin dynamics for generative modelling and sampling
+  format: Online
+  abstract: |-
+    Diffusion-based methods for generative modelling and sampling proceed by constructing a path of probability distributions connecting a tractable reference distribution to a complex target. Their success raises fundamental questions: when can stochastic dynamics reliably follow such a path, how does its geometry affect convergence, and how should the intermediate scores be estimated?
+
+    In this talk, I will address these questions through the analysis of diffusion annealed Langevin dynamics. I will present continuous-time and non-asymptotic convergence guarantees. A central quantity is the Wasserstein action of the interpolation path, which connects sampling accuracy to the choice of annealing schedule. I will also explain how functional inequalities and conditional score identities provide regularity estimates for the intermediate distributions, enabling guarantees beyond globally log-concave targets and Gaussian reference distributions. I will then turn from generative modelling, where scores can be learned from data, to sampling from an unnormalised density. Here, the same analytical ingredients guide the construction of practical algorithms where I will discuss two diffusion-based sampling strategies.
 
 - date: 2026-11-26
   speaker: Gabriel Stoltz
@@ -87,9 +93,10 @@
   speaker: Matti Vihola
   affiliation: University of Jyväskylä
   title: Mixing time of the conditional backward sampling particle filter
-  abstract: "The conditional backward sampling particle filter (CBPF; also known as the particle Gibbs with ancestor sampling, PGAS) is a powerful Markov chain Monte Carlo sampler for general state space hidden Markov model smoothing. It was proposed as an improvement over the conditional particle filter, which is known to have an O(T^2) computational time complexity under a general 'strong mixing' assumption of the model, where T is the time horizon. We provide the first proof that the CBPF admits an O(T log T) computational complexity under strong mixing, complementing strong empirical evidence of the superiority of the CBPF in practice. In particular, the CBPF's mixing time is upper bounded by O(log T), for any sufficiently large number of particles N that depends only on the mixing constants and not T. We show that an O(log T) mixing time is optimal. The proof involves the analysis of a novel coupling of two CBPFs, which involves a maximal coupling of two particle systems at each time instant. The coupling is implementable, and thus can also be used to construct unbiased, finite variance, estimates of functionals which have arbitrary dependence on the latent state's path, with a total expected cost of O(Tlog T).
+  abstract: |-
+    The conditional backward sampling particle filter (CBPF; also known as the particle Gibbs with ancestor sampling, PGAS) is a powerful Markov chain Monte Carlo sampler for general state space hidden Markov model smoothing. It was proposed as an improvement over the conditional particle filter, which is known to have an O(T^2) computational time complexity under a general 'strong mixing' assumption of the model, where T is the time horizon. We provide the first proof that the CBPF admits an O(T log T) computational complexity under strong mixing, complementing strong empirical evidence of the superiority of the CBPF in practice. In particular, the CBPF's mixing time is upper bounded by O(log T), for any sufficiently large number of particles N that depends only on the mixing constants and not T. We show that an O(log T) mixing time is optimal. The proof involves the analysis of a novel coupling of two CBPFs, which involves a maximal coupling of two particle systems at each time instant. The coupling is implementable, and thus can also be used to construct unbiased, finite variance, estimates of functionals which have arbitrary dependence on the latent state's path, with a total expected cost of O(Tlog T).
 
-The talk is based on joint work with Joona Karjalainen, Sumeetpal S. Singh and Anthony Lee."
+    The talk is based on joint work with Joona Karjalainen, Sumeetpal S. Singh and Anthony Lee.
   link: https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkaf078/8381358
   link_text: JRSSB
 
@@ -97,14 +104,15 @@ The talk is based on joint work with Joona Karjalainen, Sumeetpal S. Singh and A
   speaker: Tamas Papp
   affiliation: National University of Singapore
   title: Efficiency and tuning of unbiased MCMC
-  abstract: "The recently proposed unbiased MCMC methodology of Jacob et al. [1] eliminates the burn-in bias of standard MCMC, simplifying downstream inference and allowing more effective use of parallel computing resources. Although the method has received continued attention since its release [e.g. 2,3], key questions remain under-studied:
+  abstract: |-
+    The recently proposed unbiased MCMC methodology of Jacob et al. [1] eliminates the burn-in bias of standard MCMC, simplifying downstream inference and allowing more effective use of parallel computing resources. Although the method has received continued attention since its release [e.g. 2,3], key questions remain under-studied:
 
-  How does the efficiency of unbiased MCMC compare to that of standard MCMC?
-  How should one tune unbiased MCMC for optimal performance?
+    How does the efficiency of unbiased MCMC compare to that of standard MCMC?
+    How should one tune unbiased MCMC for optimal performance?
 
-  In this talk, I will discuss our ongoing work tackling these related questions. For the former, we provide sharp non-asymptotic bounds that demonstrate that unbiased MCMC is as efficient as standard MCMC, while additionally being unbiased. For the latter, we provide principled yet generic tuning guidelines that achieve near-optimal efficiency, and that increase the efficiency by up to 10^6× (!!) compared to prior tuning. Our work demonstrates that unbiased MCMC is a competitive alternative to standard MCMC.
+    In this talk, I will discuss our ongoing work tackling these related questions. For the former, we provide sharp non-asymptotic bounds that demonstrate that unbiased MCMC is as efficient as standard MCMC, while additionally being unbiased. For the latter, we provide principled yet generic tuning guidelines that achieve near-optimal efficiency, and that increase the efficiency by up to 10^6× (!!) compared to prior tuning. Our work demonstrates that unbiased MCMC is a competitive alternative to standard MCMC.
 
-  This talk is based on joint work with Sam Power (University of Bristol)."
+    This talk is based on joint work with Sam Power (University of Bristol).
 
   links:
   - url: https://arxiv.org/abs/1708.03625
